@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/📮_your--email@example.com-F3EFFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/📮_chj.hyeonji@gmail.com-F3EFFF?style=flat-square"/>
 <a href="노션_포트폴리오_링크"><img src="https://img.shields.io/badge/Portfolio-F3EFFF?style=flat-square&logo=notion&logoColor=8B7CF6"/></a>
 
 </div>
