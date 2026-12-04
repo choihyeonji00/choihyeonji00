@@ -1,78 +1,94 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E8,100:C9E4FF&height=200&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=45&fontColor=ffffff&fontAlignY=40&reversal=true" />
-</p>
-
-<h3 align="center">안녕하세요, 최현지입니다 👋</h3>
-<p align="center">GitHub 방문을 환영합니다.</p>
-
 <div align="center">
 
-| | |
-|:---:|:---:|
-| **이름** | 최현지 |
-| **전공** | 컴퓨터공학 |
-| **이메일** | chj.hyeonji@gmail.com |
-| **포트폴리오** | <a href="노션_포트폴리오_링크"><img src="https://img.shields.io/badge/Notion-Portfolio-000000?style=flat-square&logo=notion&logoColor=white"/></a> |
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8B7CF6&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Hyeonji+%F0%9F%91%8B;Computer+Science+Graduate;I+plan%2C+design%2C+and+build." />
+
+<br/>
+
+<img src="https://img.shields.io/badge/📮_your--email@example.com-F3EFFF?style=flat-square"/>
+<a href="노션_포트폴리오_링크"><img src="https://img.shields.io/badge/Portfolio-F3EFFF?style=flat-square&logo=notion&logoColor=8B7CF6"/></a>
 
 </div>
 
 <br/>
 
-<h3 align="center">📚 Education</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/한화시스템_BEYOND_SW_CAMP-2025.10~2026.02-333333?style=for-the-badge"/>
+### 🙋‍♀️ About Me
+
+```js
+const hyeonji = {
+  name      : "최현지",
+  major     : "Computer Science & Engineering",
+  education : "Hanwha Systems BEYOND SW CAMP (2025.10 ~ 2026.02)",
+  focus     : ["Service Planning", "Database Design", "Side Projects"],
+  motto     : "아이디어를 직접 만들어 보는 사람",
+};
+```
+
+<br/>
+
+### 🧰 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,vue,js,html,css,mysql,git,github,notion,figma&perline=11" />
 </p>
 
 <br/>
 
-<h3 align="center">🛠 Tech Stack</h3>
+### 🗂 Projects
 
-<p align="center"><b>Frontend</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+<details>
+<summary><b>🎓 졸업작품 · 프로젝트명</b> &nbsp;<code>기술1</code> <code>기술2</code></summary>
+<br/>
 
-<p align="center"><b>Backend & Database</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+- **기간** : 0000.00 ~ 0000.00
+- **소개** : 한 줄 소개
+- **역할** : 내가 맡은 역할
+- 🔗 [Repository](레포_링크)
 
-<p align="center"><b>Tools</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+</details>
+
+<details>
+<summary><b>🍔 키오스크 주문 시스템</b> &nbsp;<code>Vue 3</code> <code>Pinia</code></summary>
+<br/>
+
+- **기간** : 0000.00 ~ 0000.00
+- **역할** : 팀장
+- 관리자 통계 페이지 기획
+- 쿠폰·포인트 적립/차감 로직 설계
+- 🔗 [Repository](레포_링크)
+
+</details>
+
+<details>
+<summary><b>📖 릴레이 소설 플랫폼</b> &nbsp;<code>Spring Boot</code> <code>MariaDB</code></summary>
+<br/>
+
+- **기간** : 0000.00 ~ 0000.00
+- **역할** : 백엔드 · 아키텍처
+- 사용자 행동 이벤트 로그 설계 (5개 영역)
+- DB 논리·물리 모델링, API 명세서 작성
+- 팀 전체 API 31개 전수 테스트 통과율 100%
+- 🔗 [Repository](레포_링크)
+
+</details>
+
+<details>
+<summary><b>🗄 헬스케어 플랫폼 DB 설계</b> &nbsp;<code>MariaDB</code></summary>
+<br/>
+
+- **기간** : 0000.00 ~ 0000.00
+- **소개** : 헬스케어 서비스 데이터베이스 설계
+- 🔗 [Repository](레포_링크)
+
+</details>
 
 <br/>
 
-<h3 align="center">📁 주요 프로젝트</h3>
+### 📊 Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=choihyeonji00&layout=compact&langs_count=6&hide_border=true&bg_color=F8F6FF&title_color=8B7CF6&text_color=555555" />
+
+<br/>
 
 <div align="center">
-
-| 프로젝트 | 기간 | 한 줄 소개 | 주요 기술 | 링크 |
-|:---:|:---:|:---|:---:|:---:|
-| **키오스크 주문 시스템** | 0000.00 ~ 0000.00 | 팀장으로 참여한 키오스크 주문 웹 서비스 | `Vue 3` `Pinia` | [README](레포_링크) |
-| **헬스케어 플랫폼 DB** | 0000.00 ~ 0000.00 | 헬스케어 서비스 데이터베이스 설계 | `MariaDB` | [README](레포_링크) |
-| **릴레이 소설 플랫폼** | 0000.00 ~ 0000.00 | 여러 사용자가 이어 쓰는 소설 플랫폼 백엔드 | `Spring Boot` | [README](레포_링크) |
-
+  <sub>✦ thanks for visiting ✦</sub>
 </div>
-
-<br/>
-
-<h3 align="center">📈 Most Used Languages</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=choihyeonji00&layout=compact&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9E4FF,100:FFD6E8&height=120&section=footer" />
-</p>
