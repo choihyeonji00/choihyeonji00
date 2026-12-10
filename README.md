@@ -2,7 +2,6 @@
 
 ## Hi, I'm Hyeonji 👋
 
-서비스를 기획하고 데이터 구조를 설계하는 **최현지**입니다.
 
 <a href="mailto:chj.hyeonji@gmail.com"><img src="https://img.shields.io/badge/📮_chj.hyeonji@gmail.com-F3EFFF?style=flat-square"/></a>
 
